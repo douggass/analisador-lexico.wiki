@@ -6,8 +6,10 @@ do texto:
 • Número de palavras diferentes
 • Número médio de palavras por frase
 • Densidade léxica do texto1
+
 A densidade léxica de um texto é dada pela seguinte fórmula:
 DL = (#PalavrasDiferentes / #TotaldePalavras) * 100
+
 Onde DL é a densidade léxica, #PalavrasDiferentes é o número de palavras diferentes
 encontradas no texto e #TotaldePalavras é o número total de palavras do texto.
 
